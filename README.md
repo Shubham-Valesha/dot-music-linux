@@ -1,4 +1,12 @@
-# dot(.)music: a YouTube Music desktop app for Mac, Windows and Linux
+# dot(.)music for Linux
+
+> The Linux port of [dot(.)music](https://github.com/ansh-logics/Dot-Play) by
+> [Ansh Bhatt](https://github.com/ansh-logics), built and tested on **Omarchy** (Arch, Hyprland,
+> Wayland). It adds MPRIS media keys, the tray, single-instance support and a pacman package
+> (`packaging/linux`), so the app updates with the rest of the system. Upstream ships the macOS
+> and Windows builds.
+>
+> Everything below this box is upstream's README, kept as-is so the port stays easy to diff.
 
 ![dot(.)music, a YouTube Music desktop player, showing synced lyrics](docs/social-preview.png)
 
